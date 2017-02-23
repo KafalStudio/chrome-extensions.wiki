@@ -9,7 +9,10 @@ Install the extension by using Chrome Developer Tools. Instructions at [https://
 After installation this is how it would look like
 ![](https://cloud.githubusercontent.com/assets/520749/23275630/45cc0628-fa2d-11e6-88d6-387b6fea0fd6.png)
 
-Green color would generally indicate an oversold zone, Shade of red would indicate an overbought zone. 
+Green color would generally indicate an oversold zone, shades of red would indicate an overbought zone. 
+
+Data sourced from public websites. 
+Inspired from [Prof Bakshi's Keeping you out of trouble (Resolution I)](https://www.dropbox.com/s/d5sc291zszwc6vf/Keeping_you_out_of%20trouble.pdf?dl=0)
 
 ###Disclaimer
 
