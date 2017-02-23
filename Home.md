@@ -1,6 +1,9 @@
 Welcome to the chrome-extensions wiki!
 
 ###NSE PE Indicator
+<div align="center">
+![](https://cloud.githubusercontent.com/assets/520749/23276941/16082a70-fa32-11e6-842e-1556409e175f.png)
+</div>
 Download the zip from [https://github.com/sandeeprawat/chrome-extensions/releases](https://github.com/sandeeprawat/chrome-extensions/releases)
 
 Install the extension by using Chrome Developer Tools. Instructions at [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).
