@@ -1,5 +1,8 @@
 Welcome to the chrome-extensions wiki!
 
+###NSE PE Indicator
+Download the zip from [https://github.com/sandeeprawat/chrome-extensions/releases](https://github.com/sandeeprawat/chrome-extensions/releases) and extract locally
+
 Install the extension by using Chrome Developer Tools. Instructions at [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).
 
 
