@@ -5,7 +5,7 @@ Welcome to the chrome-extensions wiki!
 <img src="https://cloud.githubusercontent.com/assets/520749/23276941/16082a70-fa32-11e6-842e-1556409e175f.png" >
 </div>
 Download the zip from 
-<a href="https://github.com/kafalstudio/chrome-extensions/releases">Releases page</a>
+<a href="https://github.com/kafalstudio/chrome-extensions/releases">Releases</a> page.
 
 Install the extension by using Chrome Developer Tools. Instructions at [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).
 
