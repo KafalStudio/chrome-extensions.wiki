@@ -14,6 +14,11 @@ After installation this is how it would look like
 
 Green color would generally indicate an oversold zone, shades of red would indicate an overbought zone. 
 
+##Update on 06-May-2017
+Added capability to see historical chart in the button Popup.
+
+![](https://cloud.githubusercontent.com/assets/520749/25766335/94bafba8-320f-11e7-9ecb-ebd28634766a.png)
+
 Data sourced from public websites. 
 Inspired from [Prof Bakshi's Keeping you out of trouble (Resolution I)](https://www.dropbox.com/s/d5sc291zszwc6vf/Keeping_you_out_of%20trouble.pdf?dl=0)
 
