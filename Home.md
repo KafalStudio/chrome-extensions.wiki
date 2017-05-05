@@ -5,7 +5,7 @@ Welcome to the chrome-extensions wiki!
 <img src="https://cloud.githubusercontent.com/assets/520749/23276941/16082a70-fa32-11e6-842e-1556409e175f.png" >
 </div>
 Download the zip from 
-[https://github.com/kafalstudio/chrome-extensions/releases](https://github.com/kafalstudio/chrome-extensions/releases)
+[releases](https://github.com/kafalstudio/chrome-extensions/releases)
 
 Install the extension by using Chrome Developer Tools. Instructions at [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).
 
@@ -23,6 +23,6 @@ Added capability to see historical chart in the button Popup.
 Data sourced from public websites. 
 Inspired from [Prof Bakshi's Keeping you out of trouble (Resolution I)](https://www.dropbox.com/s/d5sc291zszwc6vf/Keeping_you_out_of%20trouble.pdf?dl=0)
 
-###Disclaimer
+### Disclaimer
 
 Use at your own risk. Repository developer is not responsible for any damage to your machine, pocket, body and soul.
