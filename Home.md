@@ -1,10 +1,11 @@
 Welcome to the chrome-extensions wiki!
 
-###NSE PE Indicator
+### NSE PE Indicator
 <div align="center">
 <img src="https://cloud.githubusercontent.com/assets/520749/23276941/16082a70-fa32-11e6-842e-1556409e175f.png" >
 </div>
-Download the zip from ![https://github.com/sandeeprawat/chrome-extensions/releases](https://github.com/sandeeprawat/chrome-extensions/releases)
+Download the zip from 
+[https://github.com/kafalstudio/chrome-extensions/releases](https://github.com/kafalstudio/chrome-extensions/releases)
 
 Install the extension by using Chrome Developer Tools. Instructions at [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).
 
@@ -14,7 +15,7 @@ After installation this is how it would look like
 
 Green color would generally indicate an oversold zone, shades of red would indicate an overbought zone. 
 
-##Update on 06-May-2017
+## Update on 06-May-2017
 Added capability to see historical chart in the button Popup.
 
 ![](https://cloud.githubusercontent.com/assets/520749/25766335/94bafba8-320f-11e7-9ecb-ebd28634766a.png)
