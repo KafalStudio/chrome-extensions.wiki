@@ -5,8 +5,6 @@ Welcome to the chrome-extensions wiki!
 <img src="https://cloud.githubusercontent.com/assets/520749/25784029/1c0764c8-3384-11e7-8ba3-75064978d4e4.png">
 </div>
 
-<img src="https://cloud.githubusercontent.com/assets/520749/25784029/1c0764c8-3384-11e7-8ba3-75064978d4e4.png">
-
 Download the zip from 
 <a href="https://github.com/kafalstudio/chrome-extensions/releases">Releases</a> page.
 
