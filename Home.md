@@ -5,7 +5,7 @@ Welcome to the chrome-extensions wiki!
 <img src="https://cloud.githubusercontent.com/assets/520749/25784029/1c0764c8-3384-11e7-8ba3-75064978d4e4.png">
 </div>
 
-Download the zip from 
+Download it from Chrome Web Store at <a href="https://chrome.google.com/webstore/detail/nifty-pe-watcher/ifcnlladnenabojmohhplnldmblhkdjp">NIFTY PE Watcher</a> or from 
 <a href="https://github.com/kafalstudio/chrome-extensions/releases">Releases</a> page.
 
 Install the extension by using Chrome Developer Tools. Instructions at [https://developer.chrome.com/extensions/getstarted#unpacked](https://developer.chrome.com/extensions/getstarted#unpacked).
